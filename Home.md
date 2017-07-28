@@ -1,3 +1,3 @@
 ### Table Structure
 
-![Table](http://i.imgur.com/0FjqBcr.png)
+![Imgur](http://i.imgur.com/0FjqBcr.png)
