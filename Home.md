@@ -1,3 +1,49 @@
-### Table Structure
+## Table Structure
 
 ![](http://i.imgur.com/yDsQUfR.png)
+
+
+## Details per table
+
+### USERS
+사용자 계정 정보가 저장되는 테이블
+
+|Name|Data Type|Description|Key|
+|----|---------|-----------|---|
+|USERID|VARCHAR2(20)|사용자 ID|PK|
+|USERPASSWORD|VARCHAR2(20)|사용자 Password|
+|USERNAME|VARCHAR2(20)|이름
+|USERGENDER|VARCHAR2(20)|성별
+|USEREMAIL|VARCHAR2(50)|이메일주소
+
+### BBS
+게시판의 게시물이 저장되는 테이블
+
+|Name|Data Type|Description|Key|
+|----|---------|-----------|---|
+|BBSID|NUMBER(5,0)|글번호 | pk |
+|BBSTITLE|VARCHAR2(50)|글제목
+|USERID|VARCHAR2(20)|작성자
+|BBSDATE|DATE|작성시간
+|BBSCONTENT|VARCHAR2(2048)|글내용
+|BBSAVAILABLE|NUMBER(1,0)|삭제여부
+
+### SQL
+CREATE TABLE "USERS"
+("USERID" VARCHAR2(20),
+ "USERPASSWORD" VARCHAR2(20),
+ "USERNAME" VARCHAR2(20),
+ "USERGENDER" VARCHAR2(20),
+ "USEREMAIL" VARCHAR2(50),
+  CONSTRAINT "USER_USERID_PK" PRIMARY KEY ("USERID")
+)
+
+CREATE TABLE "BBS"
+("BBSID" NUMBER(5,0),
+ "BBSTITLE" VARCHAR2(50),
+ "USERID" VARCHAR2(20),
+ "BBSDATE" DATE,
+ "BBSCONTENT" VARCHAR2(2048),
+ "BBSAVAILABLE" NUMBER(1,0),
+  CONSTRAINT "BBS_BBSID_PK" PRIMARY KEY ("BBSID")
+)
